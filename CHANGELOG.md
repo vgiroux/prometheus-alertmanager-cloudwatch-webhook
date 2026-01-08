@@ -21,6 +21,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Upgraded go to 1.17
 - Upgraded gin to v1.8.1
 - Upgraded aws-sdk-go to v1.44.135
+- Upgraded net to v0.17.0
+- Upgraded crypto to v0.14.0
+- Upgraded sys to v0.13.0
+- Upgraded text to v0.13.0
 
 ### Fixed
 
