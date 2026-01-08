@@ -18,13 +18,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Activated `CredentialsChainVerboseErrors` to get more meaningful messages when AWS session can't be created.
 - Labels are parsed as a `map[string]string` as they are variable based on the alerts received from alert manager.
 - Moved from viper to koanf for managing configuration. (No fix for this issue <https://github.com/spf13/viper/issues/373>)
-- Upgraded go to 1.17
+- Upgraded go to 1.24.11
 - Upgraded gin to v1.8.1
 - Upgraded aws-sdk-go to v1.44.135
-- Upgraded net to v0.17.0
-- Upgraded crypto to v0.14.0
-- Upgraded sys to v0.13.0
-- Upgraded text to v0.13.0
+- Upgraded net to v0.48.0
+- Upgraded crypto to v0.46.0
+- Upgraded sys to v0.40.0
+- Upgraded text to v0.32.0
 
 ### Fixed
 
