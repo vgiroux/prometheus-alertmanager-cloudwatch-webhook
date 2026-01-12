@@ -90,7 +90,9 @@ func setupRouter() *gin.Engine {
 	r.GET("/healthz", func(c *gin.Context) {
 		c.JSON(http.StatusOK, struct{}{})
 	})
-	r.GET("/metrics", gin.WrapH(promhttp.Handler()))
+    r.GET("/metrics", func(c *gin.Context) {
+		promhttp.Handler().ServeHTTP(c.Writer, c.Request)
+    })
 	r.POST("/webhook", webhook)
 
 	return r
